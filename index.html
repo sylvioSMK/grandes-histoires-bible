@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Grandes Histoires de la Bible · Parcours</title>
+  <meta name="description" content="Lisez, méditez et validez les 56 grandes histoires de la Bible, de l’Ancien au Nouveau Testament." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Cpath d='M32 14c-6-3-12-4-18-3v34c6-1 12 0 18 4 6-4 12-5 18-4V11c-6-1-12 0-18 3z' fill='%23fff'/%3E%3Cpath d='M32 14v35' stroke='%232563EB' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="fond" aria-hidden="true">
+    <span class="bulle b1"></span><span class="bulle b2"></span><span class="bulle b3"></span><span class="bulle b4"></span>
+  </div>
+
+  <div id="app" class="app"></div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="confettis" class="confettis" aria-hidden="true"></div>
+
+  <noscript>
+    <p style="padding:24px;text-align:center">Activez JavaScript pour utiliser ce parcours.</p>
+  </noscript>
+
+  <script src="data/at-1.js"></script>
+  <script src="data/at-2.js"></script>
+  <script src="data/nt-1.js"></script>
+  <script src="data/nt-2.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
